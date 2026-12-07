@@ -1,6 +1,3 @@
-# Separate harness for another paper; not part of the book's companion code
-persistbench/
-
 # Scratch data the experiments rebuild on every run
 .work/
 .scratch/
