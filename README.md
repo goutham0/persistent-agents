@@ -25,7 +25,7 @@ Everything except `companion/java` and `companion/postgres` runs on a laptop wit
 | `experiments/e8` | What a fleet asks of its store | Sects. 8.2 to 8.6 |
 | `experiments/e9` | Three agents, four simulated weeks, two runtimes | Chap. 9 |
 
-Each folder has its own README with the design, the results of the reference run, the commands to rerun it, and its limitations. The reference results are in each folder's `results/` (and `results-b/` where an experiment has a second part), next to the log of the run that produced them.
+Each folder has its own README with the design, the results of the reference run, the commands to rerun it, and its limitations. The reference results are in each folder's `results/` (and `results-b/` or `results-c-*/` where an experiment has more parts), next to the log of the run that produced them.
 
 ## Rerunning an experiment
 
