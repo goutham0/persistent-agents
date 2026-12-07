@@ -43,7 +43,7 @@ Your numbers will not match the book's digit for digit: the operating system's s
 
 ## License
 
-The code and the results are released under the MIT License (see `LICENSE`).
+Copyright 2026 Goutham Vemula. The code and the results are released under the Apache License 2.0 (see `LICENSE`).
 
 ## Citing
 
