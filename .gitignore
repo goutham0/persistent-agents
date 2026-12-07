@@ -3,6 +3,7 @@ persistbench/
 
 # Scratch data the experiments rebuild on every run
 .work/
+.scratch/
 results-quick/
 *.db
 *.db-wal
