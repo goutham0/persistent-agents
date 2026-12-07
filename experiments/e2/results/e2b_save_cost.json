@@ -1,0 +1,157 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "note_bytes": 2000,
+    "reps": 40,
+    "date": "2026-12-06 02:34:07"
+  },
+  "rows": [
+    {
+      "steps_done": 10,
+      "state_kb": 21.6,
+      "snapshot_save": {
+        "median_ms": 1.699,
+        "p10_ms": 1.479,
+        "p90_ms": 1.954
+      },
+      "journal_append": {
+        "median_ms": 1.642,
+        "p10_ms": 1.539,
+        "p90_ms": 1.838
+      },
+      "snapshot_load": {
+        "median_ms": 0.099,
+        "p10_ms": 0.097,
+        "p90_ms": 0.117
+      },
+      "journal_replay": {
+        "median_ms": 0.174,
+        "p10_ms": 0.171,
+        "p90_ms": 0.223
+      }
+    },
+    {
+      "steps_done": 50,
+      "state_kb": 101.5,
+      "snapshot_save": {
+        "median_ms": 1.959,
+        "p10_ms": 1.828,
+        "p90_ms": 2.182
+      },
+      "journal_append": {
+        "median_ms": 1.74,
+        "p10_ms": 1.57,
+        "p90_ms": 2.0
+      },
+      "snapshot_load": {
+        "median_ms": 0.29,
+        "p10_ms": 0.288,
+        "p90_ms": 0.306
+      },
+      "journal_replay": {
+        "median_ms": 0.278,
+        "p10_ms": 0.274,
+        "p90_ms": 0.301
+      }
+    },
+    {
+      "steps_done": 100,
+      "state_kb": 201.4,
+      "snapshot_save": {
+        "median_ms": 2.312,
+        "p10_ms": 2.144,
+        "p90_ms": 2.55
+      },
+      "journal_append": {
+        "median_ms": 1.593,
+        "p10_ms": 1.144,
+        "p90_ms": 1.928
+      },
+      "snapshot_load": {
+        "median_ms": 0.536,
+        "p10_ms": 0.525,
+        "p90_ms": 0.759
+      },
+      "journal_replay": {
+        "median_ms": 0.412,
+        "p10_ms": 0.404,
+        "p90_ms": 0.748
+      }
+    },
+    {
+      "steps_done": 250,
+      "state_kb": 501.1,
+      "snapshot_save": {
+        "median_ms": 2.479,
+        "p10_ms": 2.318,
+        "p90_ms": 3.023
+      },
+      "journal_append": {
+        "median_ms": 1.828,
+        "p10_ms": 1.669,
+        "p90_ms": 2.093
+      },
+      "snapshot_load": {
+        "median_ms": 0.936,
+        "p10_ms": 0.913,
+        "p90_ms": 1.106
+      },
+      "journal_replay": {
+        "median_ms": 0.619,
+        "p10_ms": 0.602,
+        "p90_ms": 0.698
+      }
+    },
+    {
+      "steps_done": 500,
+      "state_kb": 1000.6,
+      "snapshot_save": {
+        "median_ms": 4.789,
+        "p10_ms": 4.287,
+        "p90_ms": 6.138
+      },
+      "journal_append": {
+        "median_ms": 1.971,
+        "p10_ms": 1.524,
+        "p90_ms": 2.612
+      },
+      "snapshot_load": {
+        "median_ms": 2.878,
+        "p10_ms": 2.589,
+        "p90_ms": 4.085
+      },
+      "journal_replay": {
+        "median_ms": 1.4,
+        "p10_ms": 1.257,
+        "p90_ms": 2.005
+      }
+    },
+    {
+      "steps_done": 1000,
+      "state_kb": 1999.7,
+      "snapshot_save": {
+        "median_ms": 9.964,
+        "p10_ms": 9.185,
+        "p90_ms": 12.441
+      },
+      "journal_append": {
+        "median_ms": 1.715,
+        "p10_ms": 1.303,
+        "p90_ms": 2.328
+      },
+      "snapshot_load": {
+        "median_ms": 5.501,
+        "p10_ms": 4.791,
+        "p90_ms": 6.399
+      },
+      "journal_replay": {
+        "median_ms": 4.883,
+        "p10_ms": 4.45,
+        "p90_ms": 5.489
+      }
+    }
+  ]
+}

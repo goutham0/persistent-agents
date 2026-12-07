@@ -1,0 +1,24 @@
+# Separate harness for another paper; not part of the book's companion code
+persistbench/
+
+# Scratch data the experiments rebuild on every run
+.work/
+results-quick/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Java build output and downloaded jars
+out/
+libs/
+*.class
+
+# Local settings and secrets
+.env
+.env.*

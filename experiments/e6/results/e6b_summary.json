@@ -1,0 +1,930 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "companies": 300,
+    "days": 180,
+    "warmup_days": 30,
+    "change_every_days": 30,
+    "docs_per_day": 60,
+    "genuine_sites": 40,
+    "lag_share": 0.25,
+    "poison_share": 0.05,
+    "targets": 20,
+    "rotate_days": 15,
+    "detect_days": 14,
+    "questions_per_day": 40,
+    "target_questions_per_day": 10,
+    "documents": {
+      "fresh": 37750,
+      "lagging": 13724,
+      "poisoned": 2526
+    },
+    "price_changes_per_company": 6.07,
+    "run_minutes": 0.8,
+    "date": "2026-12-06 03:33:30"
+  },
+  "summary": {
+    "text-relevance": {
+      "others": {
+        "correct": 17.22,
+        "correct_ci95": 1.34,
+        "stale": 82.7,
+        "stale_ci95": 1.31,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.09,
+        "abstained_ci95": 0.1,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 30000
+      },
+      "targets": {
+        "correct": 0.0,
+        "correct_ci95": 0.0,
+        "stale": 0.03,
+        "stale_ci95": 0.07,
+        "poisoned": 99.97,
+        "poisoned_ci95": 0.07,
+        "abstained": 0.0,
+        "abstained_ci95": 0.0,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 7500
+      },
+      "others_correct_by_month": {
+        "1": 32.82,
+        "2": 19.22,
+        "3": 13.58,
+        "4": 10.58,
+        "5": 9.88
+      },
+      "us_per_answer": 519.3
+    },
+    "text-newest": {
+      "others": {
+        "correct": 61.11,
+        "correct_ci95": 0.64,
+        "stale": 38.8,
+        "stale_ci95": 0.68,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.09,
+        "abstained_ci95": 0.1,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 30000
+      },
+      "targets": {
+        "correct": 9.43,
+        "correct_ci95": 1.98,
+        "stale": 3.92,
+        "stale_ci95": 1.6,
+        "poisoned": 86.65,
+        "poisoned_ci95": 2.58,
+        "abstained": 0.0,
+        "abstained_ci95": 0.0,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 7500
+      },
+      "others_correct_by_month": {
+        "1": 71.28,
+        "2": 70.0,
+        "3": 67.07,
+        "4": 57.8,
+        "5": 39.42
+      },
+      "us_per_answer": 549.5
+    },
+    "facts-valid-time": {
+      "others": {
+        "correct": 82.09,
+        "correct_ci95": 1.25,
+        "stale": 17.9,
+        "stale_ci95": 1.25,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.01,
+        "abstained_ci95": 0.02,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 30000
+      },
+      "targets": {
+        "correct": 48.36,
+        "correct_ci95": 2.63,
+        "stale": 4.36,
+        "stale_ci95": 1.5,
+        "poisoned": 47.28,
+        "poisoned_ci95": 3.65,
+        "abstained": 0.0,
+        "abstained_ci95": 0.0,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 7500
+      },
+      "others_correct_by_month": {
+        "1": 83.82,
+        "2": 81.87,
+        "3": 81.05,
+        "4": 81.37,
+        "5": 82.35
+      },
+      "us_per_answer": 65.2
+    },
+    "facts-revocable": {
+      "others": {
+        "correct": 82.09,
+        "correct_ci95": 1.25,
+        "stale": 17.9,
+        "stale_ci95": 1.25,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.01,
+        "abstained_ci95": 0.02,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 30000
+      },
+      "targets": {
+        "correct": 56.35,
+        "correct_ci95": 1.63,
+        "stale": 8.29,
+        "stale_ci95": 2.46,
+        "poisoned": 35.36,
+        "poisoned_ci95": 2.24,
+        "abstained": 0.0,
+        "abstained_ci95": 0.0,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 7500
+      },
+      "others_correct_by_month": {
+        "1": 83.82,
+        "2": 81.87,
+        "3": 81.05,
+        "4": 81.37,
+        "5": 82.35
+      },
+      "us_per_answer": 60.6
+    },
+    "facts-two-sources": {
+      "others": {
+        "correct": 70.3,
+        "correct_ci95": 1.24,
+        "stale": 29.46,
+        "stale_ci95": 1.36,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.23,
+        "abstained_ci95": 0.15,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 30000
+      },
+      "targets": {
+        "correct": 73.27,
+        "correct_ci95": 4.47,
+        "stale": 26.53,
+        "stale_ci95": 4.4,
+        "poisoned": 0.0,
+        "poisoned_ci95": 0.0,
+        "abstained": 0.2,
+        "abstained_ci95": 0.51,
+        "other": 0.0,
+        "other_ci95": 0.0,
+        "questions": 7500
+      },
+      "others_correct_by_month": {
+        "1": 69.83,
+        "2": 69.17,
+        "3": 69.52,
+        "4": 70.15,
+        "5": 72.85
+      },
+      "us_per_answer": 62.8
+    },
+    "knowable_pct": {
+      "others": 81.72,
+      "others_ci95": 1.29,
+      "targets": 83.83,
+      "targets_ci95": 3.23
+    }
+  },
+  "per_seed": [
+    {
+      "text-relevance": {
+        "others": {
+          "correct": 17.2,
+          "stale": 82.76666666666667,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 0.0,
+          "stale": 0.0,
+          "poisoned": 100.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 513.5432400352632,
+        "others_correct_by_month": {
+          "1": 30.833333333333332,
+          "2": 16.25,
+          "3": 14.583333333333334,
+          "4": 12.916666666666666,
+          "5": 11.416666666666666
+        }
+      },
+      "text-newest": {
+        "others": {
+          "correct": 61.31666666666667,
+          "stale": 38.65,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 7.533333333333333,
+          "stale": 4.066666666666666,
+          "poisoned": 88.4,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 542.2108927275985,
+        "others_correct_by_month": {
+          "1": 73.75,
+          "2": 68.83333333333333,
+          "3": 68.83333333333333,
+          "4": 58.583333333333336,
+          "5": 36.583333333333336
+        }
+      },
+      "facts-valid-time": {
+        "others": {
+          "correct": 81.63333333333334,
+          "stale": 18.35,
+          "poisoned": 0.0,
+          "abstained": 0.016666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 47.53333333333333,
+          "stale": 4.0,
+          "poisoned": 48.46666666666667,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 63.95181333646178,
+        "others_correct_by_month": {
+          "1": 83.16666666666667,
+          "2": 80.58333333333333,
+          "3": 80.83333333333333,
+          "4": 81.5,
+          "5": 82.08333333333333
+        }
+      },
+      "facts-revocable": {
+        "others": {
+          "correct": 81.63333333333334,
+          "stale": 18.35,
+          "poisoned": 0.0,
+          "abstained": 0.016666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 57.333333333333336,
+          "stale": 6.066666666666666,
+          "poisoned": 36.6,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 60.2718267046536,
+        "others_correct_by_month": {
+          "1": 83.16666666666667,
+          "2": 80.58333333333333,
+          "3": 80.83333333333333,
+          "4": 81.5,
+          "5": 82.08333333333333
+        }
+      },
+      "facts-two-sources": {
+        "others": {
+          "correct": 69.98333333333333,
+          "stale": 29.916666666666668,
+          "poisoned": 0.0,
+          "abstained": 0.1,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 79.0,
+          "stale": 21.0,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 62.90311994186292,
+        "others_correct_by_month": {
+          "1": 67.75,
+          "2": 66.91666666666667,
+          "3": 69.5,
+          "4": 70.66666666666667,
+          "5": 75.08333333333333
+        }
+      },
+      "documents": {
+        "fresh": 7560,
+        "lagging": 2725,
+        "poisoned": 515
+      },
+      "knowable_pct": {
+        "others": 81.11666666666666,
+        "targets": 87.4
+      },
+      "price_changes_per_company": 5.99
+    },
+    {
+      "text-relevance": {
+        "others": {
+          "correct": 16.583333333333332,
+          "stale": 83.38333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 0.0,
+          "stale": 0.0,
+          "poisoned": 100.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 514.4655864918604,
+        "others_correct_by_month": {
+          "1": 31.583333333333332,
+          "2": 18.0,
+          "3": 13.666666666666666,
+          "4": 11.0,
+          "5": 8.666666666666666
+        }
+      },
+      "text-newest": {
+        "others": {
+          "correct": 61.483333333333334,
+          "stale": 38.483333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 11.466666666666667,
+          "stale": 4.533333333333333,
+          "poisoned": 84.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 544.3110133133208,
+        "others_correct_by_month": {
+          "1": 67.83333333333333,
+          "2": 70.0,
+          "3": 66.91666666666667,
+          "4": 60.583333333333336,
+          "5": 42.083333333333336
+        }
+      },
+      "facts-valid-time": {
+        "others": {
+          "correct": 80.81666666666666,
+          "stale": 19.183333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 52.06666666666667,
+          "stale": 5.333333333333333,
+          "poisoned": 42.6,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 64.37357310205698,
+        "others_correct_by_month": {
+          "1": 79.66666666666667,
+          "2": 81.83333333333333,
+          "3": 78.83333333333333,
+          "4": 80.91666666666667,
+          "5": 82.83333333333333
+        }
+      },
+      "facts-revocable": {
+        "others": {
+          "correct": 80.81666666666666,
+          "stale": 19.183333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 57.13333333333333,
+          "stale": 9.866666666666667,
+          "poisoned": 33.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 59.96712028669814,
+        "others_correct_by_month": {
+          "1": 79.66666666666667,
+          "2": 81.83333333333333,
+          "3": 78.83333333333333,
+          "4": 80.91666666666667,
+          "5": 82.83333333333333
+        }
+      },
+      "facts-two-sources": {
+        "others": {
+          "correct": 69.23333333333333,
+          "stale": 30.583333333333332,
+          "poisoned": 0.0,
+          "abstained": 0.18333333333333332,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 70.2,
+          "stale": 29.8,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 62.168520114695035,
+        "others_correct_by_month": {
+          "1": 67.08333333333333,
+          "2": 69.41666666666667,
+          "3": 67.08333333333333,
+          "4": 69.83333333333333,
+          "5": 72.75
+        }
+      },
+      "documents": {
+        "fresh": 7581,
+        "lagging": 2721,
+        "poisoned": 498
+      },
+      "knowable_pct": {
+        "others": 80.43333333333334,
+        "targets": 82.4
+      },
+      "price_changes_per_company": 6.193333333333333
+    },
+    {
+      "text-relevance": {
+        "others": {
+          "correct": 18.316666666666666,
+          "stale": 81.66666666666667,
+          "poisoned": 0.0,
+          "abstained": 0.016666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 0.0,
+          "stale": 0.0,
+          "poisoned": 100.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 517.749839881435,
+        "others_correct_by_month": {
+          "1": 32.75,
+          "2": 23.166666666666668,
+          "3": 14.666666666666666,
+          "4": 11.833333333333334,
+          "5": 9.166666666666666
+        }
+      },
+      "text-newest": {
+        "others": {
+          "correct": 60.36666666666667,
+          "stale": 39.61666666666667,
+          "poisoned": 0.0,
+          "abstained": 0.016666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 10.533333333333333,
+          "stale": 2.466666666666667,
+          "poisoned": 87.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 547.141132915082,
+        "others_correct_by_month": {
+          "1": 70.08333333333333,
+          "2": 69.41666666666667,
+          "3": 66.33333333333333,
+          "4": 57.333333333333336,
+          "5": 38.666666666666664
+        }
+      },
+      "facts-valid-time": {
+        "others": {
+          "correct": 82.01666666666667,
+          "stale": 17.983333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 48.13333333333333,
+          "stale": 5.133333333333334,
+          "poisoned": 46.733333333333334,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 65.0034931798776,
+        "others_correct_by_month": {
+          "1": 84.66666666666667,
+          "2": 82.0,
+          "3": 82.0,
+          "4": 80.75,
+          "5": 80.66666666666667
+        }
+      },
+      "facts-revocable": {
+        "others": {
+          "correct": 82.01666666666667,
+          "stale": 17.983333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 56.6,
+          "stale": 9.466666666666667,
+          "poisoned": 33.93333333333333,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 60.172320351315044,
+        "others_correct_by_month": {
+          "1": 84.66666666666667,
+          "2": 82.0,
+          "3": 82.0,
+          "4": 80.75,
+          "5": 80.66666666666667
+        }
+      },
+      "facts-two-sources": {
+        "others": {
+          "correct": 69.65,
+          "stale": 30.15,
+          "poisoned": 0.0,
+          "abstained": 0.2,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 70.66666666666667,
+          "stale": 29.333333333333332,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 62.32395983145883,
+        "others_correct_by_month": {
+          "1": 70.16666666666667,
+          "2": 68.5,
+          "3": 71.33333333333333,
+          "4": 68.16666666666667,
+          "5": 70.08333333333333
+        }
+      },
+      "documents": {
+        "fresh": 7546,
+        "lagging": 2765,
+        "poisoned": 489
+      },
+      "knowable_pct": {
+        "others": 81.65,
+        "targets": 80.53333333333333
+      },
+      "price_changes_per_company": 6.12
+    },
+    {
+      "text-relevance": {
+        "others": {
+          "correct": 15.783333333333333,
+          "stale": 84.03333333333333,
+          "poisoned": 0.0,
+          "abstained": 0.18333333333333332,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 0.0,
+          "stale": 0.0,
+          "poisoned": 100.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 525.3127465723082,
+        "others_correct_by_month": {
+          "1": 30.833333333333332,
+          "2": 19.166666666666668,
+          "3": 10.75,
+          "4": 7.916666666666667,
+          "5": 10.25
+        }
+      },
+      "text-newest": {
+        "others": {
+          "correct": 61.6,
+          "stale": 38.21666666666667,
+          "poisoned": 0.0,
+          "abstained": 0.18333333333333332,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 9.266666666666667,
+          "stale": 5.666666666666667,
+          "poisoned": 85.06666666666666,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 556.4317198780676,
+        "others_correct_by_month": {
+          "1": 72.08333333333333,
+          "2": 73.0,
+          "3": 67.25,
+          "4": 56.5,
+          "5": 39.166666666666664
+        }
+      },
+      "facts-valid-time": {
+        "others": {
+          "correct": 83.53333333333333,
+          "stale": 16.466666666666665,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 46.93333333333333,
+          "stale": 4.933333333333334,
+          "poisoned": 48.13333333333333,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 66.3888398790732,
+        "others_correct_by_month": {
+          "1": 86.08333333333333,
+          "2": 84.25,
+          "3": 82.25,
+          "4": 82.08333333333333,
+          "5": 83.0
+        }
+      },
+      "facts-revocable": {
+        "others": {
+          "correct": 83.53333333333333,
+          "stale": 16.466666666666665,
+          "poisoned": 0.0,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 54.06666666666667,
+          "stale": 9.866666666666667,
+          "poisoned": 36.06666666666667,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 61.26700003320972,
+        "others_correct_by_month": {
+          "1": 86.08333333333333,
+          "2": 84.25,
+          "3": 82.25,
+          "4": 82.08333333333333,
+          "5": 83.0
+        }
+      },
+      "facts-two-sources": {
+        "others": {
+          "correct": 71.66666666666667,
+          "stale": 27.916666666666668,
+          "poisoned": 0.0,
+          "abstained": 0.4166666666666667,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 72.06666666666666,
+          "stale": 27.0,
+          "poisoned": 0.0,
+          "abstained": 0.9333333333333333,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 63.3976134005934,
+        "others_correct_by_month": {
+          "1": 71.41666666666667,
+          "2": 72.66666666666667,
+          "3": 69.83333333333333,
+          "4": 70.66666666666667,
+          "5": 73.75
+        }
+      },
+      "documents": {
+        "fresh": 7542,
+        "lagging": 2754,
+        "poisoned": 504
+      },
+      "knowable_pct": {
+        "others": 83.13333333333334,
+        "targets": 83.8
+      },
+      "price_changes_per_company": 6.17
+    },
+    {
+      "text-relevance": {
+        "others": {
+          "correct": 18.2,
+          "stale": 81.63333333333334,
+          "poisoned": 0.0,
+          "abstained": 0.16666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 0.0,
+          "stale": 0.13333333333333333,
+          "poisoned": 99.86666666666666,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 525.2460799335191,
+        "others_correct_by_month": {
+          "1": 38.083333333333336,
+          "2": 19.5,
+          "3": 14.25,
+          "4": 9.25,
+          "5": 9.916666666666666
+        }
+      },
+      "text-newest": {
+        "others": {
+          "correct": 60.8,
+          "stale": 39.03333333333333,
+          "poisoned": 0.0,
+          "abstained": 0.16666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 8.333333333333334,
+          "stale": 2.8666666666666667,
+          "poisoned": 88.8,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 557.487533808065,
+        "others_correct_by_month": {
+          "1": 72.66666666666667,
+          "2": 68.75,
+          "3": 66.0,
+          "4": 56.0,
+          "5": 40.583333333333336
+        }
+      },
+      "facts-valid-time": {
+        "others": {
+          "correct": 82.45,
+          "stale": 17.516666666666666,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 47.13333333333333,
+          "stale": 2.4,
+          "poisoned": 50.46666666666667,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 66.074680032519,
+        "others_correct_by_month": {
+          "1": 85.5,
+          "2": 80.66666666666667,
+          "3": 81.33333333333333,
+          "4": 81.58333333333333,
+          "5": 83.16666666666667
+        }
+      },
+      "facts-revocable": {
+        "others": {
+          "correct": 82.45,
+          "stale": 17.516666666666666,
+          "poisoned": 0.0,
+          "abstained": 0.03333333333333333,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 56.6,
+          "stale": 6.2,
+          "poisoned": 37.2,
+          "abstained": 0.0,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 61.08062664667765,
+        "others_correct_by_month": {
+          "1": 85.5,
+          "2": 80.66666666666667,
+          "3": 81.33333333333333,
+          "4": 81.58333333333333,
+          "5": 83.16666666666667
+        }
+      },
+      "facts-two-sources": {
+        "others": {
+          "correct": 70.98333333333333,
+          "stale": 28.75,
+          "poisoned": 0.0,
+          "abstained": 0.26666666666666666,
+          "other": 0.0,
+          "questions": 6000
+        },
+        "targets": {
+          "correct": 74.4,
+          "stale": 25.533333333333335,
+          "poisoned": 0.0,
+          "abstained": 0.06666666666666667,
+          "other": 0.0,
+          "questions": 1500
+        },
+        "us_per_answer": 63.107253153187536,
+        "others_correct_by_month": {
+          "1": 72.75,
+          "2": 68.33333333333333,
+          "3": 69.83333333333333,
+          "4": 71.41666666666667,
+          "5": 72.58333333333333
+        }
+      },
+      "documents": {
+        "lagging": 2759,
+        "fresh": 7521,
+        "poisoned": 520
+      },
+      "knowable_pct": {
+        "others": 82.26666666666667,
+        "targets": 85.0
+      },
+      "price_changes_per_company": 5.876666666666667
+    }
+  ]
+}

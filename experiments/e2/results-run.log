@@ -1,0 +1,52 @@
+baseline: no crashes
+ideal task time T = 1.052 s
+crash level: MTBF = 4.0 x T = 4.207 s
+crash level: MTBF = 1.0 x T = 1.052 s
+crash level: MTBF = 0.5 x T = 0.526 s
+crash level: MTBF = 0.25 x T = 0.263 s
+{
+  "python": "3.14.6",
+  "sqlite": "3.50.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpus": 12,
+  "steps": 40,
+  "step_ms": 25,
+  "note_bytes": 2000,
+  "seeds": 5,
+  "tasks_per_seed": 20,
+  "max_attempts": 50,
+  "workers": 8,
+  "ideal_task_s": 1.05175,
+  "run_minutes": 8.02,
+  "date": "2026-12-06 02:32:41"
+}
+{'strategy': 'none', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.0833, 'writes_per_task': 0, 'kb_written_per_task': 0.0, 'kb_stored_at_end': 0.0, 'ms_per_write': nan, 'resume_load_ms': nan, 'work_s': 1.05527}
+{'strategy': 'snapshot-10', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.11385, 'writes_per_task': 5, 'kb_written_per_task': 204.11963, 'kb_stored_at_end': 152.0, 'ms_per_write': 5.99804, 'resume_load_ms': nan, 'work_s': 1.08977}
+{'strategy': 'snapshot-5', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.14083, 'writes_per_task': 9, 'kb_written_per_task': 367.41357, 'kb_stored_at_end': 160.0, 'ms_per_write': 5.5733, 'resume_load_ms': nan, 'work_s': 1.11136}
+{'strategy': 'snapshot-2', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.17353, 'writes_per_task': 21, 'kb_written_per_task': 857.29541, 'kb_stored_at_end': 168.0, 'ms_per_write': 4.68223, 'resume_load_ms': nan, 'work_s': 1.15197}
+{'strategy': 'snapshot-1', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.29287, 'writes_per_task': 41, 'kb_written_per_task': 1673.76514, 'kb_stored_at_end': 168.0, 'ms_per_write': 5.35367, 'resume_load_ms': nan, 'work_s': 1.27399}
+{'strategy': 'journal', 'mtbf_ratio': None, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.0, 'crashes_per_task': 0, 'run_time_to_finish_s': 1.26279, 'writes_per_task': 41, 'kb_written_per_task': 79.71777, 'kb_stored_at_end': 96.0, 'ms_per_write': 4.84492, 'resume_load_ms': nan, 'work_s': 1.24312}
+{'strategy': 'snapshot-10', 'mtbf_ratio': 4.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.03268, 'crashes_per_task': 0.27, 'run_time_to_finish_s': 1.1146, 'writes_per_task': 5, 'kb_written_per_task': 204.11963, 'kb_stored_at_end': 152.0, 'ms_per_write': 3.93605, 'resume_load_ms': 0.32206}
+{'strategy': 'snapshot-5', 'mtbf_ratio': 4.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.01732, 'crashes_per_task': 0.26, 'run_time_to_finish_s': 1.10929, 'writes_per_task': 9, 'kb_written_per_task': 367.41357, 'kb_stored_at_end': 160.0, 'ms_per_write': 3.57554, 'resume_load_ms': 0.26061}
+{'strategy': 'snapshot-2', 'mtbf_ratio': 4.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.00976, 'crashes_per_task': 0.27, 'run_time_to_finish_s': 1.14221, 'writes_per_task': 21, 'kb_written_per_task': 857.29541, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.43113, 'resume_load_ms': 0.27887}
+{'strategy': 'snapshot-1', 'mtbf_ratio': 4.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.00707, 'crashes_per_task': 0.29, 'run_time_to_finish_s': 1.21982, 'writes_per_task': 41, 'kb_written_per_task': 1673.76514, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.72295, 'resume_load_ms': 0.28944}
+{'strategy': 'journal', 'mtbf_ratio': 4.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.00659, 'crashes_per_task': 0.27, 'run_time_to_finish_s': 1.20251, 'writes_per_task': 41, 'kb_written_per_task': 79.71777, 'kb_stored_at_end': 96.0, 'ms_per_write': 3.53062, 'resume_load_ms': 0.28025}
+{'strategy': 'snapshot-10', 'mtbf_ratio': 1.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.12854, 'crashes_per_task': 1.07, 'run_time_to_finish_s': 1.20667, 'writes_per_task': 5, 'kb_written_per_task': 204.11963, 'kb_stored_at_end': 152.0, 'ms_per_write': 3.70259, 'resume_load_ms': 0.28479}
+{'strategy': 'snapshot-5', 'mtbf_ratio': 1.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.07951, 'crashes_per_task': 1.07, 'run_time_to_finish_s': 1.16541, 'writes_per_task': 9, 'kb_written_per_task': 367.41357, 'kb_stored_at_end': 160.0, 'ms_per_write': 3.44044, 'resume_load_ms': 0.29051}
+{'strategy': 'snapshot-2', 'mtbf_ratio': 1.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.03659, 'crashes_per_task': 1.04, 'run_time_to_finish_s': 1.15776, 'writes_per_task': 21, 'kb_written_per_task': 857.29541, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.16393, 'resume_load_ms': 0.29101}
+{'strategy': 'snapshot-1', 'mtbf_ratio': 1.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.02683, 'crashes_per_task': 1.11, 'run_time_to_finish_s': 1.22162, 'writes_per_task': 41, 'kb_written_per_task': 1673.76514, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.35059, 'resume_load_ms': 0.2958}
+{'strategy': 'journal', 'mtbf_ratio': 1.0, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.02585, 'crashes_per_task': 1.06, 'run_time_to_finish_s': 1.19793, 'writes_per_task': 41, 'kb_written_per_task': 79.71777, 'kb_stored_at_end': 96.0, 'ms_per_write': 3.04825, 'resume_load_ms': 0.31678}
+{'strategy': 'snapshot-10', 'mtbf_ratio': 0.5, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.33146, 'crashes_per_task': 2.8, 'run_time_to_finish_s': 1.39998, 'writes_per_task': 4.99, 'kb_written_per_task': 203.51569, 'kb_stored_at_end': 152.0, 'ms_per_write': 3.71381, 'resume_load_ms': 0.28262}
+{'strategy': 'snapshot-5', 'mtbf_ratio': 0.5, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.17439, 'crashes_per_task': 2.56, 'run_time_to_finish_s': 1.24833, 'writes_per_task': 9, 'kb_written_per_task': 367.41357, 'kb_stored_at_end': 160.0, 'ms_per_write': 3.3143, 'resume_load_ms': 0.27781}
+{'strategy': 'snapshot-2', 'mtbf_ratio': 0.5, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.08805, 'crashes_per_task': 2.43, 'run_time_to_finish_s': 1.19322, 'writes_per_task': 20.99, 'kb_written_per_task': 857.04373, 'kb_stored_at_end': 168.0, 'ms_per_write': 2.9839, 'resume_load_ms': 0.2861}
+{'strategy': 'snapshot-1', 'mtbf_ratio': 0.5, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.06, 'crashes_per_task': 2.49, 'run_time_to_finish_s': 1.23681, 'writes_per_task': 40.98, 'kb_written_per_task': 1672.9878, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.18826, 'resume_load_ms': 0.29056}
+{'strategy': 'journal', 'mtbf_ratio': 0.5, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.05951, 'crashes_per_task': 2.45, 'run_time_to_finish_s': 1.21546, 'writes_per_task': 41, 'kb_written_per_task': 79.71777, 'kb_stored_at_end': 96.0, 'ms_per_write': 2.75249, 'resume_load_ms': 0.2712}
+{'strategy': 'snapshot-10', 'mtbf_ratio': 0.25, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.79244, 'crashes_per_task': 6.95, 'run_time_to_finish_s': 1.84618, 'writes_per_task': 4.99, 'kb_written_per_task': 203.31998, 'kb_stored_at_end': 152.0, 'ms_per_write': 3.53953, 'resume_load_ms': 0.29791}
+{'strategy': 'snapshot-5', 'mtbf_ratio': 0.25, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.35415, 'crashes_per_task': 5.23, 'run_time_to_finish_s': 1.41911, 'writes_per_task': 9, 'kb_written_per_task': 367.41357, 'kb_stored_at_end': 160.0, 'ms_per_write': 3.3834, 'resume_load_ms': 0.30193}
+{'strategy': 'snapshot-2', 'mtbf_ratio': 0.25, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.1661, 'crashes_per_task': 4.64, 'run_time_to_finish_s': 1.26395, 'writes_per_task': 20.98, 'kb_written_per_task': 856.12666, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.09724, 'resume_load_ms': 0.29924}
+{'strategy': 'snapshot-1', 'mtbf_ratio': 0.25, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.11415, 'crashes_per_task': 4.77, 'run_time_to_finish_s': 1.27804, 'writes_per_task': 40.98, 'kb_written_per_task': 1673.55535, 'kb_stored_at_end': 168.0, 'ms_per_write': 3.12419, 'resume_load_ms': 0.29284}
+{'strategy': 'journal', 'mtbf_ratio': 0.25, 'tasks': 100, 'completion_pct': 100.0, 'calls_vs_ideal': 1.11098, 'crashes_per_task': 4.63, 'run_time_to_finish_s': 1.24931, 'writes_per_task': 40.99, 'kb_written_per_task': 79.69824, 'kb_stored_at_end': 96.0, 'ms_per_write': 2.69126, 'resume_load_ms': 0.29252}
+{'mtbf_ratio': 4.0, 'mtbf_s': 4.207, 'save_ms': 5.354, 'step_ms': 25.653, 'young_interval_s': 0.2122, 'young_interval_steps': 8.27, 'fastest_measured': 'snapshot-5'}
+{'mtbf_ratio': 1.0, 'mtbf_s': 1.0518, 'save_ms': 5.354, 'step_ms': 25.653, 'young_interval_s': 0.1061, 'young_interval_steps': 4.14, 'fastest_measured': 'snapshot-2'}
+{'mtbf_ratio': 0.5, 'mtbf_s': 0.5259, 'save_ms': 5.354, 'step_ms': 25.653, 'young_interval_s': 0.075, 'young_interval_steps': 2.93, 'fastest_measured': 'snapshot-2'}
+{'mtbf_ratio': 0.25, 'mtbf_s': 0.2629, 'save_ms': 5.354, 'step_ms': 25.653, 'young_interval_s': 0.0531, 'young_interval_steps': 2.07, 'fastest_measured': 'snapshot-2'}

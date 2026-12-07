@@ -1,0 +1,27 @@
+openjdk version "21.0.13.1" 2026-11-17 LTS
+PASS  1.3: the first run plans once and stops at the simulated crash
+PASS  1.3: the resumed run finishes all four steps
+PASS  1.3: the resumed run reuses the saved plan instead of planning again
+PASS  1.3: steps finished before the crash are not run again
+PASS  1.3: the step that crashed runs once more
+PASS  1.3: the checkpoint file reads back as an equal record
+PASS  1.3: no temporary file is left behind
+PASS  3.4: two live calls are journaled as seq 1 and 2
+PASS  3.4: replayed calls are answered from the journal, not the model
+PASS  3.4: replayed answers equal the original answers
+PASS  3.4: the first call past the journal goes live as seq 3
+PASS  3.4: a different request on replay raises ReplayDivergence
+PASS  3.4: a journal opened at seq 2 replays only seq 3
+PASS  3.4: the same request always serializes to the same JSON
+      a record serializes as {"context":"c","question":"q"}
+      a map serializes as {"alpha":2,"mid":3,"zeta":1}
+PASS  4.3: a done effect is not sent again; the stored outcome is returned
+PASS  4.3: the effect is recorded as done
+PASS  4.3: an effect in doubt at a keyed receiver is resent with the same key
+PASS  4.3: an effect in doubt at an unkeyed receiver is held, not resent
+PASS  4.3: a held effect stays blocked until a person settles it
+PASS  4.3: with RESEND, an effect in doubt at an unkeyed receiver is sent again
+PASS  4.3: a permanent error marks the effect failed
+PASS  4.3: a failed effect is not retried
+PASS  4.3: a compensated effect is not sent again
+ALL PASSED

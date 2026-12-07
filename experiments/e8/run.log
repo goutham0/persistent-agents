@@ -1,0 +1,320 @@
+A/B {'tasks': 1000, 'indexes': True, 'sync': 'NORMAL'} rep 0: 1965 steps/s
+A/B {'tasks': 1000, 'indexes': True, 'sync': 'NORMAL'} rep 1: 973 steps/s
+A/B {'tasks': 1000, 'indexes': True, 'sync': 'NORMAL'} rep 2: 1095 steps/s
+A/B {'tasks': 1000, 'indexes': False, 'sync': 'NORMAL'} rep 0: 474 steps/s
+A/B {'tasks': 1000, 'indexes': False, 'sync': 'NORMAL'} rep 1: 232 steps/s
+A/B {'tasks': 1000, 'indexes': False, 'sync': 'NORMAL'} rep 2: 415 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'NORMAL'} rep 0: 936 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'NORMAL'} rep 1: 1376 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'NORMAL'} rep 2: 1582 steps/s
+A/B {'tasks': 10000, 'indexes': False, 'sync': 'NORMAL'} rep 0: 53 steps/s
+A/B {'tasks': 10000, 'indexes': False, 'sync': 'NORMAL'} rep 1: 39 steps/s
+A/B {'tasks': 10000, 'indexes': False, 'sync': 'NORMAL'} rep 2: 54 steps/s
+A/B {'tasks': 100000, 'indexes': True, 'sync': 'NORMAL'} rep 0: 1115 steps/s
+A/B {'tasks': 100000, 'indexes': True, 'sync': 'NORMAL'} rep 1: 1844 steps/s
+A/B {'tasks': 100000, 'indexes': True, 'sync': 'NORMAL'} rep 2: 908 steps/s
+A/B {'tasks': 100000, 'indexes': False, 'sync': 'NORMAL'} rep 0: 5 steps/s
+A/B {'tasks': 100000, 'indexes': False, 'sync': 'NORMAL'} rep 1: 5 steps/s
+A/B {'tasks': 100000, 'indexes': False, 'sync': 'NORMAL'} rep 2: 5 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'FULL'} rep 0: 467 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'FULL'} rep 1: 471 steps/s
+A/B {'tasks': 10000, 'indexes': True, 'sync': 'FULL'} rep 2: 525 steps/s
+C {'tasks': 1000, 'offered_steps_per_s': 672.3, 'wake_interval_s': 1.49, 'duration_s': 60, 'wakes': 32272, 'lag_s_p50': 0.385, 'lag_s_p95': 0.626, 'lag_s_p99': 0.813, 'lag_s_max': 0.937, 'empty_claims': 274}
+C {'tasks': 10000, 'offered_steps_per_s': 649.1, 'wake_interval_s': 15.4, 'duration_s': 60, 'wakes': 38591, 'lag_s_p50': 0.27, 'lag_s_p95': 0.75, 'lag_s_p99': 0.848, 'lag_s_max': 0.967, 'empty_claims': 254}
+C {'tasks': 100000, 'offered_steps_per_s': 644.4, 'wake_interval_s': 155.18, 'duration_s': 155.2, 'wakes': 104315, 'lag_s_p50': 0.272, 'lag_s_p95': 1.875, 'lag_s_p99': 5.838, 'lag_s_max': 6.903, 'empty_claims': 627}
+D {'page_bodies': 'pointer', 'tasks': 2000, 'steps': 24000, 'wall_s': 17.6, 'file_bytes_before': 4300800, 'file_bytes_after_vacuum': 42201088, 'file_bytes_per_agent_day': 18950, 'logical_bytes_per_agent_day': {'tasks': 1443, 'step_journal': 15535, 'memories': 851, 'effects': 233}, 'rows_per_agent_day': {'step_journal': 27.52, 'memories': 3.52, 'effects': 0.63}}
+D {'page_bodies': 'inline', 'tasks': 2000, 'steps': 24000, 'wall_s': 40.2, 'file_bytes_before': 4300800, 'file_bytes_after_vacuum': 587325440, 'file_bytes_per_agent_day': 291512, 'logical_bytes_per_agent_day': {'tasks': 1444, 'step_journal': 250493, 'memories': 874, 'effects': 246}, 'rows_per_agent_day': {'step_journal': 27.62, 'memories': 3.62, 'effects': 0.66}}
+E lease 10 rep 0: 16 in flight, 16 reclaimed, 0 missing
+E lease 10 rep 1: 16 in flight, 16 reclaimed, 0 missing
+E {'lease_s': 10, 'in_flight_samples': 32, 'reclaim_s_mean': 9.43, 'reclaim_s_p50': 9.53, 'reclaim_s_max': 10.39, 'heartbeats_per_s': 3.35, 'steps_per_s': 2.67, 'heartbeats_per_step': 1.26}
+E lease 30 rep 0: 16 in flight, 16 reclaimed, 0 missing
+E lease 30 rep 1: 16 in flight, 16 reclaimed, 0 missing
+E {'lease_s': 30, 'in_flight_samples': 32, 'reclaim_s_mean': 27.22, 'reclaim_s_p50': 26.72, 'reclaim_s_max': 29.6, 'heartbeats_per_s': 0.0, 'steps_per_s': 2.8, 'heartbeats_per_step': 0.0}
+E lease 60 rep 0: 16 in flight, 16 reclaimed, 0 missing
+E lease 60 rep 1: 16 in flight, 16 reclaimed, 0 missing
+E {'lease_s': 60, 'in_flight_samples': 32, 'reclaim_s_mean': 57.3, 'reclaim_s_p50': 58.09, 'reclaim_s_max': 58.82, 'heartbeats_per_s': 0.0, 'steps_per_s': 2.96, 'heartbeats_per_step': 0.0}
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "duration": 10,
+    "sync": "NORMAL",
+    "interval": 0,
+    "lease": 30,
+    "model_ms": 0,
+    "idle_sleep": 0.05,
+    "steps_per_task": 0,
+    "inline_pages": false,
+    "log_claims": false,
+    "seed": 0,
+    "parts": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "sizes": [
+      1000,
+      10000,
+      100000
+    ],
+    "max_unindexed": 100000,
+    "workers": 8,
+    "reps": 3,
+    "cap_seconds": 15,
+    "lag_seconds": 60,
+    "storage_tasks": 2000,
+    "leases": [
+      10,
+      30,
+      60
+    ],
+    "kill_reps": 2,
+    "lease_workers": 16,
+    "lease_model_ms": 4000,
+    "run_minutes": 24.08,
+    "date": "2026-12-06 04:48:47"
+  },
+  "capacity": [
+    {
+      "tasks": 1000,
+      "indexes": true,
+      "sync": "NORMAL",
+      "steps_per_s": 1344.6,
+      "ci95": 1343.8,
+      "claim_ms_p50": 0.117,
+      "claim_ms_p99": 9.134,
+      "save_ms_p50": 0.136,
+      "save_ms_p99": 11.056,
+      "step_ms_p50": 0.486,
+      "lease_lost": 0,
+      "per_rep": [
+        1965.2,
+        973.1,
+        1095.5
+      ]
+    },
+    {
+      "tasks": 1000,
+      "indexes": false,
+      "sync": "NORMAL",
+      "steps_per_s": 373.7,
+      "ci95": 312.7,
+      "claim_ms_p50": 2.621,
+      "claim_ms_p99": 5.946,
+      "save_ms_p50": 0.06,
+      "save_ms_p99": 0.4,
+      "step_ms_p50": 0.321,
+      "lease_lost": 0,
+      "per_rep": [
+        473.8,
+        232.4,
+        414.9
+      ]
+    },
+    {
+      "tasks": 10000,
+      "indexes": true,
+      "sync": "NORMAL",
+      "steps_per_s": 1298.3,
+      "ci95": 819.9,
+      "claim_ms_p50": 0.109,
+      "claim_ms_p99": 10.632,
+      "save_ms_p50": 0.119,
+      "save_ms_p99": 11.418,
+      "step_ms_p50": 0.411,
+      "lease_lost": 0,
+      "per_rep": [
+        936.3,
+        1376.1,
+        1582.5
+      ]
+    },
+    {
+      "tasks": 10000,
+      "indexes": false,
+      "sync": "NORMAL",
+      "steps_per_s": 48.5,
+      "ci95": 19.9,
+      "claim_ms_p50": 17.873,
+      "claim_ms_p99": 152.19,
+      "save_ms_p50": 0.053,
+      "save_ms_p99": 0.58,
+      "step_ms_p50": 0.344,
+      "lease_lost": 0,
+      "per_rep": [
+        52.7,
+        39.3,
+        53.6
+      ]
+    },
+    {
+      "tasks": 100000,
+      "indexes": true,
+      "sync": "NORMAL",
+      "steps_per_s": 1288.8,
+      "ci95": 1220.8,
+      "claim_ms_p50": 0.15,
+      "claim_ms_p99": 10.66,
+      "save_ms_p50": 0.137,
+      "save_ms_p99": 12.448,
+      "step_ms_p50": 0.477,
+      "lease_lost": 0,
+      "per_rep": [
+        1114.5,
+        1843.6,
+        908.3
+      ]
+    },
+    {
+      "tasks": 100000,
+      "indexes": false,
+      "sync": "NORMAL",
+      "steps_per_s": 4.8,
+      "ci95": 0.2,
+      "claim_ms_p50": 215.714,
+      "claim_ms_p99": 16951.309,
+      "save_ms_p50": 0.098,
+      "save_ms_p99": 0.712,
+      "step_ms_p50": 0.639,
+      "lease_lost": 0,
+      "per_rep": [
+        4.7,
+        4.8,
+        4.8
+      ]
+    },
+    {
+      "tasks": 10000,
+      "indexes": true,
+      "sync": "FULL",
+      "steps_per_s": 487.6,
+      "ci95": 80.6,
+      "claim_ms_p50": 0.388,
+      "claim_ms_p99": 4.91,
+      "save_ms_p50": 0.41,
+      "save_ms_p99": 3.093,
+      "step_ms_p50": 1.41,
+      "lease_lost": 0,
+      "per_rep": [
+        467.1,
+        470.7,
+        525.0
+      ]
+    }
+  ],
+  "wake_lag": [
+    {
+      "tasks": 1000,
+      "offered_steps_per_s": 672.3,
+      "wake_interval_s": 1.49,
+      "duration_s": 60,
+      "wakes": 32272,
+      "lag_s_p50": 0.385,
+      "lag_s_p95": 0.626,
+      "lag_s_p99": 0.813,
+      "lag_s_max": 0.937,
+      "empty_claims": 274
+    },
+    {
+      "tasks": 10000,
+      "offered_steps_per_s": 649.1,
+      "wake_interval_s": 15.4,
+      "duration_s": 60,
+      "wakes": 38591,
+      "lag_s_p50": 0.27,
+      "lag_s_p95": 0.75,
+      "lag_s_p99": 0.848,
+      "lag_s_max": 0.967,
+      "empty_claims": 254
+    },
+    {
+      "tasks": 100000,
+      "offered_steps_per_s": 644.4,
+      "wake_interval_s": 155.18,
+      "duration_s": 155.2,
+      "wakes": 104315,
+      "lag_s_p50": 0.272,
+      "lag_s_p95": 1.875,
+      "lag_s_p99": 5.838,
+      "lag_s_max": 6.903,
+      "empty_claims": 627
+    }
+  ],
+  "storage": [
+    {
+      "page_bodies": "pointer",
+      "tasks": 2000,
+      "steps": 24000,
+      "wall_s": 17.6,
+      "file_bytes_before": 4300800,
+      "file_bytes_after_vacuum": 42201088,
+      "file_bytes_per_agent_day": 18950,
+      "logical_bytes_per_agent_day": {
+        "tasks": 1443,
+        "step_journal": 15535,
+        "memories": 851,
+        "effects": 233
+      },
+      "rows_per_agent_day": {
+        "step_journal": 27.52,
+        "memories": 3.52,
+        "effects": 0.63
+      }
+    },
+    {
+      "page_bodies": "inline",
+      "tasks": 2000,
+      "steps": 24000,
+      "wall_s": 40.2,
+      "file_bytes_before": 4300800,
+      "file_bytes_after_vacuum": 587325440,
+      "file_bytes_per_agent_day": 291512,
+      "logical_bytes_per_agent_day": {
+        "tasks": 1444,
+        "step_journal": 250493,
+        "memories": 874,
+        "effects": 246
+      },
+      "rows_per_agent_day": {
+        "step_journal": 27.62,
+        "memories": 3.62,
+        "effects": 0.66
+      }
+    }
+  ],
+  "leases": [
+    {
+      "lease_s": 10,
+      "in_flight_samples": 32,
+      "reclaim_s_mean": 9.43,
+      "reclaim_s_p50": 9.53,
+      "reclaim_s_max": 10.39,
+      "heartbeats_per_s": 3.35,
+      "steps_per_s": 2.67,
+      "heartbeats_per_step": 1.26
+    },
+    {
+      "lease_s": 30,
+      "in_flight_samples": 32,
+      "reclaim_s_mean": 27.22,
+      "reclaim_s_p50": 26.72,
+      "reclaim_s_max": 29.6,
+      "heartbeats_per_s": 0.0,
+      "steps_per_s": 2.8,
+      "heartbeats_per_step": 0.0
+    },
+    {
+      "lease_s": 60,
+      "in_flight_samples": 32,
+      "reclaim_s_mean": 57.3,
+      "reclaim_s_p50": 58.09,
+      "reclaim_s_max": 58.82,
+      "heartbeats_per_s": 0.0,
+      "steps_per_s": 2.96,
+      "heartbeats_per_step": 0.0
+    }
+  ]
+}

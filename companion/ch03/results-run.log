@@ -1,0 +1,40 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "tasks_per_seed": 100,
+    "steps": 12,
+    "call_ms": 20,
+    "mean_kill_s": 0.25,
+    "run_minutes": 2.41,
+    "date": "2026-12-06 02:36:52"
+  },
+  "summary": {
+    "journal": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1585,
+      "mean_crashes_per_task": 3.17,
+      "alerts": 3359,
+      "contradicted_alerts": 0,
+      "tasks_with_contradiction": 0,
+      "duplicate_alerts": 335,
+      "live_calls_vs_ideal": 1.096
+    },
+    "reask": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1486,
+      "mean_crashes_per_task": 2.97,
+      "alerts": 3067,
+      "contradicted_alerts": 142,
+      "tasks_with_contradiction": 126,
+      "duplicate_alerts": 121,
+      "live_calls_vs_ideal": 1.1709
+    }
+  }
+}
+PASS: every journaled task finished, and no alert was contradicted.

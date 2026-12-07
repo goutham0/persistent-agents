@@ -1,0 +1,61 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "tasks_per_seed": 100,
+    "steps": 12,
+    "call_ms": 20,
+    "mean_kill_s": 0.25,
+    "workers": 8,
+    "run_minutes": 4.39,
+    "date": "2026-12-06 03:21:09"
+  },
+  "summary": {
+    "reask": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1816,
+      "mean_crashes_per_task": 3.63,
+      "alerts": 3176,
+      "contradicted_alerts": 201,
+      "tasks_with_contradiction": 160,
+      "duplicate_alerts": 195,
+      "tasks_with_duplicate": 162,
+      "missing_alerts": 0,
+      "unrecorded": 0,
+      "live_calls_vs_ideal": 1.2111
+    },
+    "journal": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1884,
+      "mean_crashes_per_task": 3.77,
+      "alerts": 3432,
+      "contradicted_alerts": 0,
+      "tasks_with_contradiction": 0,
+      "duplicate_alerts": 465,
+      "tasks_with_duplicate": 278,
+      "missing_alerts": 0,
+      "unrecorded": 0,
+      "live_calls_vs_ideal": 1.0959
+    },
+    "ledger": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1931,
+      "mean_crashes_per_task": 3.86,
+      "alerts": 2981,
+      "contradicted_alerts": 0,
+      "tasks_with_contradiction": 0,
+      "duplicate_alerts": 0,
+      "tasks_with_duplicate": 0,
+      "missing_alerts": 0,
+      "unrecorded": 0,
+      "live_calls_vs_ideal": 1.0937
+    }
+  }
+}
+PASS: every task finished; no alert was contradicted, duplicated, missing, or unrecorded.

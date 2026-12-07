@@ -1,0 +1,44 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "tasks": 100,
+    "stage_s": 1.0,
+    "mail_ms": 20,
+    "mean_kill_s": 0.03,
+    "poll_s": 0.01,
+    "workers": 16,
+    "run_minutes": 1.08,
+    "date": "2026-12-06 03:23:55"
+  },
+  "summary": {
+    "tasks": 500,
+    "reviewer_answers": {
+      "in time": 310,
+      "immediate": 73,
+      "late": 64,
+      "never": 53
+    },
+    "duplicate_deliveries": 91,
+    "runs": 3122,
+    "hard_kills": 1966,
+    "suspensions": 739,
+    "finished": 500,
+    "exactly_one_request": 500,
+    "exactly_one_outcome": 500,
+    "right_outcome": 500,
+    "right_reminders": 500,
+    "lost_wakeups": 0,
+    "answers_recorded": 412,
+    "deliveries_that_woke_the_task": 258,
+    "deliveries_kept_in_mailbox": 194,
+    "published": 383,
+    "escalated": 117,
+    "wake_latency_ms_median": 4.6,
+    "wake_latency_ms_p95": 10.7
+  }
+}
+PASS: every task finished with one request, the right reminders, and the right outcome.

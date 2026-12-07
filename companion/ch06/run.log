@@ -1,0 +1,52 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "tasks": 100,
+    "steps": 12,
+    "call_ms": 20,
+    "fail_p": 0.2,
+    "kill_window": [
+      0.2,
+      0.7
+    ],
+    "workers": 8,
+    "run_minutes": 3.12,
+    "date": "2026-12-06 03:59:41"
+  },
+  "summary": {
+    "tasks": 500,
+    "crash_landed_after_finish": 4,
+    "none": {
+      "flagged": 0,
+      "orphans": 1304,
+      "missing": 606,
+      "should_remember": 2665,
+      "tasks_with_bad_memory": 453
+    },
+    "retract": {
+      "flagged": 1370,
+      "orphans": 0,
+      "missing": 639,
+      "should_remember": 2656,
+      "tasks_with_bad_memory": 368
+    },
+    "retract+rename": {
+      "flagged": 1370,
+      "orphans": 0,
+      "missing": 0,
+      "should_remember": 2637,
+      "tasks_with_bad_memory": 0
+    },
+    "erase": {
+      "memories_erased": 498,
+      "erased_step_was_in_backup": 248,
+      "came_back_after_delete": 353,
+      "came_back_after_tombstone": 0
+    }
+  }
+}
+PASS: after each restore, every memory matches its task; no tombstoned memory came back.

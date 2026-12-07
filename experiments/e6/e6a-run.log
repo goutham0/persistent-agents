@@ -1,0 +1,84 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpus": 12,
+    "seeds": 5,
+    "tasks": 100,
+    "steps": 12,
+    "call_ms": 20,
+    "fail_p": 0.2,
+    "mean_kill_s": 0.25,
+    "max_attempts": 200,
+    "workers": 8,
+    "run_minutes": 4.1,
+    "date": "2026-12-06 03:37:41"
+  },
+  "summary": {
+    "direct": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1806,
+      "mean_crashes_per_task": 3.61,
+      "retried_steps": 736,
+      "should_remember": 2709,
+      "memory_rows": 3798,
+      "correct": 2709,
+      "duplicates": 297,
+      "orphans": 792,
+      "missing": 0,
+      "tasks_with_bad_memory": 428,
+      "bad_rows_per_100_memories_by_seed": [
+        29.85,
+        28.66,
+        27.93,
+        30.37,
+        26.39
+      ]
+    },
+    "keyed": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1752,
+      "mean_crashes_per_task": 3.5,
+      "retried_steps": 652,
+      "should_remember": 2703,
+      "memory_rows": 3038,
+      "correct": 2703,
+      "duplicates": 0,
+      "orphans": 335,
+      "missing": 0,
+      "tasks_with_bad_memory": 242,
+      "bad_rows_per_100_memories_by_seed": [
+        9.88,
+        11.55,
+        11.43,
+        11.88,
+        10.35
+      ]
+    },
+    "staged": {
+      "tasks": 500,
+      "completed": 500,
+      "crashes": 1722,
+      "mean_crashes_per_task": 3.44,
+      "retried_steps": 641,
+      "should_remember": 2685,
+      "memory_rows": 2685,
+      "correct": 2685,
+      "duplicates": 0,
+      "orphans": 0,
+      "missing": 0,
+      "tasks_with_bad_memory": 0,
+      "bad_rows_per_100_memories_by_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
+PASS: with staged memory writes, every memory matches the task's final record.

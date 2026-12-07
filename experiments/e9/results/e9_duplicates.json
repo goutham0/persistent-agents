@@ -1,0 +1,111 @@
+{
+ "scout": {
+  "tasks": 12000,
+  "seeds": 20,
+  "repeats": [
+   {
+    "receiver": "mail",
+    "effect": "approval",
+    "per_1000": 28.8,
+    "after_crash_per_1000": 1.4,
+    "after_failed_step_per_1000": 27.4
+   },
+   {
+    "receiver": "mail",
+    "effect": "briefing",
+    "per_1000": 21.9,
+    "after_crash_per_1000": 0.8,
+    "after_failed_step_per_1000": 21.1
+   },
+   {
+    "receiver": "chat",
+    "effect": "alert",
+    "per_1000": 10.0,
+    "after_crash_per_1000": 0.7,
+    "after_failed_step_per_1000": 9.3
+   }
+  ]
+ },
+ "onboarding": {
+  "tasks": 6000,
+  "seeds": 20,
+  "repeats": [
+   {
+    "receiver": "mail",
+    "effect": "welcome",
+    "per_1000": 50.7,
+    "after_crash_per_1000": 2.0,
+    "after_failed_step_per_1000": 48.7
+   },
+   {
+    "receiver": "mail",
+    "effect": "mgr:request",
+    "per_1000": 23.8,
+    "after_crash_per_1000": 1.3,
+    "after_failed_step_per_1000": 22.5
+   },
+   {
+    "receiver": "procurement",
+    "effect": "laptop",
+    "per_1000": 20.7,
+    "after_crash_per_1000": 0.8,
+    "after_failed_step_per_1000": 19.8
+   },
+   {
+    "receiver": "helpdesk",
+    "effect": "ticket:day1",
+    "per_1000": 19.5,
+    "after_crash_per_1000": 0.7,
+    "after_failed_step_per_1000": 18.8
+   },
+   {
+    "receiver": "chat",
+    "effect": "checkin",
+    "per_1000": 18.0,
+    "after_crash_per_1000": 0.2,
+    "after_failed_step_per_1000": 17.8
+   },
+   {
+    "receiver": "legacy",
+    "effect": "account:erp",
+    "per_1000": 5.8,
+    "after_crash_per_1000": 0.0,
+    "after_failed_step_per_1000": 5.8
+   },
+   {
+    "receiver": "mail",
+    "effect": "mgr:escalate",
+    "per_1000": 1.8,
+    "after_crash_per_1000": 0.2,
+    "after_failed_step_per_1000": 1.7
+   },
+   {
+    "receiver": "procurement",
+    "effect": "laptop:cancel",
+    "per_1000": 1.0,
+    "after_crash_per_1000": 0.0,
+    "after_failed_step_per_1000": 1.0
+   }
+  ]
+ },
+ "followup": {
+  "tasks": 40000,
+  "seeds": 20,
+  "repeats": [
+   {
+    "receiver": "esp",
+    "effect": "email",
+    "per_1000": 64.7,
+    "after_crash_per_1000": 2.5,
+    "after_failed_step_per_1000": 62.2
+   },
+   {
+    "receiver": "crm-tasks",
+    "effect": "owner-task",
+    "per_1000": 2.3,
+    "after_crash_per_1000": 0.1,
+    "after_failed_step_per_1000": 2.2
+   }
+  ]
+ }
+}

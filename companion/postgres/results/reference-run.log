@@ -1,0 +1,90 @@
+PostgreSQL 18.7, psycopg 3.3.9, Python 3.14.6
+-- chapter 2
+PASS  2.1: the reference schema creates its seven tables
+PASS  2.2: a pending task is claimed, with its last checkpoint
+PASS  2.2: the claimed task is running under the claimer's lease
+PASS  2.3: the fenced save writes the checkpoint
+PASS  2.2: a task under a live lease is not claimed again
+PASS  2.2: a running task whose lease expired is claimed by another worker
+PASS  2.3: the old owner's save raises LeaseLost and changes nothing
+PASS  2.3: the new owner's save goes through
+PASS  2.2: a suspended task is claimed once its timer fires, and not before
+PASS  2.2: six workers claiming at once get every task exactly once
+PASS  2.3: work_forever lets a task go on LeaseLost and claims the next one
+-- chapter 3
+PASS  3.2: two live calls are journaled as seq 1 and 2
+PASS  3.2: a resumed journal returns the recorded answers without calling the model
+PASS  3.2: the first call past the record goes live as seq 3
+PASS  3.2: a different request on replay raises ReplayDivergence
+PASS  3.2: a journal opened at start_seq 2 replays only seq 3
+PASS  3.2: the request hash does not depend on key order
+PASS  3.2: a stale worker recording the same position fails on the primary key
+PASS  3.3: the checkpoint after a crash in step 3 covers steps 1 and 2 (seq 6)
+PASS  3.3: on resume, the plan and the crashed step's fetch and assess come from the journal
+PASS  3.3: the resumed task finishes with every note's journal position
+      TOAST table: 160 KB after the insert, 1720 KB after 10 updates that change the value, 1720 KB after 10 more that change only another column
+PASS  3.2: each update that changes a large value writes a new copy of it; an update that leaves it alone does not
+-- chapter 4
+PASS  4.2: a done effect is not sent again; the recorded outcome is returned
+PASS  4.2: an effect in doubt at a keyed receiver is resent with the same key
+PASS  4.2: under hold, an effect in doubt at an unkeyed receiver is held, and stays held
+PASS  4.2: under resend, an effect in doubt at an unkeyed receiver is sent again
+PASS  4.2: a permanent error marks the effect failed, and a failed effect is not retried
+PASS  4.2: a compensated effect is not sent again
+PASS  4.4: the step's alerts and its checkpoint commit together, once per key
+PASS  4.4: a worker that lost its lease queues nothing
+PASS  4.4: a relay that crashes mid-batch leaves the batch unsent; the next relay sends it again with the same keys (at least once)
+PASS  4.5: compensations run newest first; after a crash, the undo in doubt is resent with the same key and finished undos are not repeated
+PASS  4.5: every action with an undo ends compensated; an action without one is left alone
+-- chapter 5
+PASS  5.4: an event with nobody waiting is kept
+PASS  5.3: an event that arrived first is returned at once; the task never suspends
+PASS  5.3: with nothing in the mailbox, the task suspends with a wake condition and a timer
+PASS  5.4: the event wakes the waiting task: pending, timer cleared
+PASS  5.4: a second copy of the event changes nothing
+PASS  5.3: after the wake, replay reaches wait_for again and gets the event
+PASS  5.3: a deadline that has passed returns a timeout
+PASS  5.3/5.4: an event after the deadline wakes nothing and is ignored; the timer fires and wait_for returns a timeout
+PASS  5.3/5.4: with the advisory lock, 50 races lose no wake-up (0 lost)
+      without the lock, 49 of 50 races lost the wake-up
+PASS  5.5: at 30 hours, the first reminder goes out and the task waits for the second deadline
+PASS  5.5: after the answer, replay returns it and sends no reminder twice
+PASS  5.5: with no answer, two reminders and the escalation go out once each, even on replay
+-- chapter 6
+PASS  6.1: the memory record and its indexes are created
+PASS  6.2: the step's memories and its checkpoint commit together, under derived keys
+PASS  6.2: running the same step again writes nothing new (ON CONFLICT DO NOTHING)
+PASS  6.2: a note's value is stored as SQL NULL, as listing 6.1 says (found NULL)
+PASS  6.2: a worker that lost its lease leaves no memories behind
+PASS  6.3: the latest claim about the world wins, not the latest written; retracted claims are skipped
+PASS  6.3: an audit as of 7 June sees the claim retracted on 8 June
+PASS  6.3: claims not yet recorded, or about later times, are left out
+      plan for listing 6.3: Limit  (cost=3.74..5.86 rows=1 width=62) (actual time=0.048..0.050 rows=1.00 loops=1) | Buffers: shared hit=6 | ->  Incremental Sort  (cost=3.74..60.97 rows=27 width=62) (actual time=0.044..0.045 rows=1.00 loops=1) | Sort Key: as_of DESC, written_at DESC
+PASS  6.3: with 60,000 claims, the query is answered from the index memories_current
+PASS  6.4: the corroboration query uses the same index
+PASS  6.4: support is counted in sites, so one site's duplicates never corroborate; retracted claims don't count
+PASS  6.5: flags a memory with no journal entry, one ahead of the checkpoint, and one whose task the restore lost, nothing else
+      running listing 6.6 as one call with parameters fails: cannot insert multiple commands into a prepared statement
+PASS  6.6: the log keeps a hash, the journal entry is redacted, and the memory becomes a tombstone
+PASS  6.6: a replayed step cannot write the erased memory again
+-- chapter 7
+PASS  7.1: the manifests table and the new columns are added to a store that already has tasks
+PASS  7.1: an existing task starts on its agent's current version
+PASS  7.3: a pinned task stays on its version while retirement is far off
+PASS  7.3: inside the margin before retirement, a pinned task moves on; a candidate is never chosen
+PASS  7.3: at_wake moves the task only when it wakes
+PASS  7.3: at_boundary walks the chain of live versions, one version at a time
+PASS  7.4: format drift shows up as a second value type for the same key
+PASS  7.4: rows whose value is a JSON scalar or JSON null don't break the query
+-- chapter 8
+PASS  8.1: the timer branch claims a batch of due tasks, oldest first, with the given lease
+      plan for listing 8.1's inner query uses: tasks_due, tasks_pkey
+PASS  8.1: the claim is served by the partial index tasks_due
+PASS  8.2: suspended tasks are grouped by what they wait for, with overdue timers counted
+PASS  8.3: old finished tasks lose their journal, except the entries a memory points to
+PASS  8.4: finds a running task with no recent save, and a task claimed again and again
+PASS  8.5: a third model call in one step is refused before it is made
+PASS  8.5: the task's total is enforced across steps
+PASS  8.5: calls a person granted are allowed
+PASS  8.5: replay is never stopped by the budget; the next live call is
+ALL PASSED

@@ -1,0 +1,2749 @@
+{
+ "environment": {
+  "python": "3.14.6",
+  "sqlite": "3.50.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seeds": 1,
+  "scale": 0.1,
+  "run_minutes": 0.03,
+  "date": "2026-12-06 05:15:18",
+  "faults": {
+   "mtbf": 600.0,
+   "lost": 0.02,
+   "refused": 0.01,
+   "tool_timeout": 0.02,
+   "model_error": 0.003,
+   "dup_events": 0.05,
+   "deploys": true,
+   "outage": [
+    727200.0,
+    734400.0
+   ],
+   "upgrade_at": 1260000.0
+  }
+ },
+ "groups": [
+  {
+   "study": "followup",
+   "build": "baseline",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 2.58,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.13,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 130,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.13,
+     "ci95": 0.0
+    },
+    "outcomes.negative": {
+     "mean": 22,
+     "ci95": 0.0
+    },
+    "outcomes.neutral": {
+     "mean": 24,
+     "ci95": 0.0
+    },
+    "outcomes.no-response": {
+     "mean": 61,
+     "ci95": 0.0
+    },
+    "outcomes.positive": {
+     "mean": 84,
+     "ci95": 0.0
+    },
+    "outcomes.unsubscribed": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 2.58,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.65,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 200,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 4319.7,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.1,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "followup",
+   "build": "baseline",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 2.755,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 1.5625,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.2564,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 97.5,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 90.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.5445,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.015,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 210.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 2.5,
+     "ci95": 0.0
+    },
+    "failed_reasons.model_outage": {
+     "mean": 5,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 128,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.2,
+     "ci95": 0.0
+    },
+    "outcomes.failed": {
+     "mean": 5,
+     "ci95": 0.0
+    },
+    "outcomes.negative": {
+     "mean": 19,
+     "ci95": 0.0
+    },
+    "outcomes.neutral": {
+     "mean": 25,
+     "ci95": 0.0
+    },
+    "outcomes.no-response": {
+     "mean": 60,
+     "ci95": 0.0
+    },
+    "outcomes.positive": {
+     "mean": 82,
+     "ci95": 0.0
+    },
+    "outcomes.unsubscribed": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 75.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 10.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.crash": {
+     "mean": 15.0,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.error": {
+     "mean": 60.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 2.535,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.64,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 200,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 4499.1,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.3,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.11,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "followup",
+   "build": "durable",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 2.58,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.13,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 130,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.13,
+     "ci95": 0.0
+    },
+    "outcomes.negative": {
+     "mean": 20,
+     "ci95": 0.0
+    },
+    "outcomes.neutral": {
+     "mean": 26,
+     "ci95": 0.0
+    },
+    "outcomes.no-response": {
+     "mean": 61,
+     "ci95": 0.0
+    },
+    "outcomes.positive": {
+     "mean": 84,
+     "ci95": 0.0
+    },
+    "outcomes.unsubscribed": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 2.58,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 3.535,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 0.84,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.65,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 3.71,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 200,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 4319.7,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.1,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "followup",
+   "build": "durable",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 2.795,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 170.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.15,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 1.0733,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.03,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 130,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.15,
+     "ci95": 0.0
+    },
+    "outcomes.negative": {
+     "mean": 19,
+     "ci95": 0.0
+    },
+    "outcomes.neutral": {
+     "mean": 27,
+     "ci95": 0.0
+    },
+    "outcomes.no-response": {
+     "mean": 61,
+     "ci95": 0.0
+    },
+    "outcomes.positive": {
+     "mean": 84,
+     "ci95": 0.0
+    },
+    "outcomes.unsubscribed": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 35.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 30.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 2.595,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 3.53,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 0.84,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.65,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 3.725,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 200,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 4367.7,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.3,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.02,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "baseline",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 11.4667,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 29,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 11.4667,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 10,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6390.0,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.1,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "baseline",
+   "faults": false,
+   "variant": "no-shipped-flag",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 12.3,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 13.3333,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 3466.6667,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "lost_events_per_1000.shipped": {
+     "mean": 866.6667,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 29,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 866.6667,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 12.3,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 10,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6390.0,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "baseline",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 11.7333,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 3.2069,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 96.6667,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 73.3333,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.5682,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0667,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 3.3333,
+     "ci95": 0.0
+    },
+    "failed_reasons.model_outage": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 3.1,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.failed": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 233.3333,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.crash": {
+     "mean": 66.6667,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.error": {
+     "mean": 166.6667,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 11.1333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6768.3333,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.2,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.2667,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "baseline",
+   "faults": true,
+   "variant": "no-shipped-flag",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 12.4333,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 3.0345,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 96.6667,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 10.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 3600.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 3.3333,
+     "ci95": 0.0
+    },
+    "failed_reasons.model_outage": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "lost_events_per_1000.shipped": {
+     "mean": 833.3333,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.failed": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 28,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 200.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 833.3333,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.error": {
+     "mean": 200.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 12.0333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 9,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6368.3333,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.1,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "durable",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 11.5333,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.9333,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 29,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 11.5333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 9.3333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 2.0333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 14.3333,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 10,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6390.0,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.2,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "onboarding",
+   "build": "durable",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 11.8333,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 200.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 2.9667,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.2817,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0333,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 33.3333,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 2.9667,
+     "ci95": 0.0
+    },
+    "outcomes.cancelled": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "outcomes.onboarded": {
+     "mean": 29,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 1,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 33.3333,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 133.3333,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 11.5667,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 9.3667,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 2.0667,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 14.3667,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 30,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 10,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 6448.3333,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.4,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0333,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "scout",
+   "build": "baseline",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 12.45,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 14.45,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 200.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 65,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 14.45,
+     "ci95": 0.0
+    },
+    "outcomes.delivered": {
+     "mean": 56,
+     "ci95": 0.0
+    },
+    "outcomes.rejected": {
+     "mean": 4,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 12.45,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 1.0833,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 60,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 15,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 49566.6667,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.3,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "scout",
+   "build": "baseline",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 12.2,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 15.0182,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 91.6667,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 81.6667,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.6831,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0833,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 550.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 8.3333,
+     "ci95": 0.0
+    },
+    "failed_reasons.model_outage": {
+     "mean": 5,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 63,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 13.7667,
+     "ci95": 0.0
+    },
+    "outcomes.delivered": {
+     "mean": 53,
+     "ci95": 0.0
+    },
+    "outcomes.failed": {
+     "mean": 5,
+     "ci95": 0.0
+    },
+    "outcomes.rejected": {
+     "mean": 2,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.crash": {
+     "mean": 33.3333,
+     "ci95": 0.0
+    },
+    "repeat_deliveries_per_1000_by_cause.error": {
+     "mean": 66.6667,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 11.6833,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 1.05,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 60,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 15,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 47753.5,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.5,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.1667,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "scout",
+   "build": "durable",
+   "faults": false,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 12.45,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 14.4,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 65,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 14.4,
+     "ci95": 0.0
+    },
+    "outcomes.delivered": {
+     "mean": 56,
+     "ci95": 0.0
+    },
+    "outcomes.rejected": {
+     "mean": 4,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 12.45,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 2.8833,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 1.3167,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 1.0833,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 25.85,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 60,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 15,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 49399.1667,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.3,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.0,
+     "ci95": 0.0
+    }
+   }
+  },
+  {
+   "study": "scout",
+   "build": "durable",
+   "faults": true,
+   "variant": "",
+   "seeds": 1,
+   "stats": {
+    "attempts_per_task": {
+     "mean": 13.3,
+     "ci95": 0.0
+    },
+    "backoffs_per_1000": {
+     "mean": 700.0,
+     "ci95": 0.0
+    },
+    "bad_memories_per_100": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "calls_per_completed_task": {
+     "mean": 14.5,
+     "ci95": 0.0
+    },
+    "completed_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "correct_pct": {
+     "mean": 100.0,
+     "ci95": 0.0
+    },
+    "crashes_per_100_attempts": {
+     "mean": 1.1278,
+     "ci95": 0.0
+    },
+    "crashes_per_task": {
+     "mean": 0.15,
+     "ci95": 0.0
+    },
+    "deploy_kills": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "divergences": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "event_refusals_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "failed_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "held_already_delivered": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "held_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "late_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "memories": {
+     "mean": 62,
+     "ci95": 0.0
+    },
+    "model_calls_per_task": {
+     "mean": 14.5,
+     "ci95": 0.0
+    },
+    "outcomes.delivered": {
+     "mean": 56,
+     "ci95": 0.0
+    },
+    "outcomes.rejected": {
+     "mean": 4,
+     "ci95": 0.0
+    },
+    "per_1000.access_left_open": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.duplicate_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.early_welcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.email_after_unsubscribe": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.false_escalation": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.laptop_not_cancelled": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.missing_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.record_disagrees": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.reminder_after_reply": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.unrecorded_actions": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "per_1000.wrong_outcome": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "person_checks": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "reconciled_per_1000": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "resent_per_1000": {
+     "mean": 166.6667,
+     "ci95": 0.0
+    },
+    "steps_finished_on_old_version": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_mixed_versions": {
+     "mean": 0,
+     "ci95": 0.0
+    },
+    "steps_per_task": {
+     "mean": 12.45,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.effects": {
+     "mean": 2.8667,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.events": {
+     "mean": 1.3167,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.memories": {
+     "mean": 1.0333,
+     "ci95": 0.0
+    },
+    "store_rows_per_task.step_journal": {
+     "mean": 25.8333,
+     "ci95": 0.0
+    },
+    "tasks": {
+     "mean": 60,
+     "ci95": 0.0
+    },
+    "tasks_on_both_versions": {
+     "mean": 15,
+     "ci95": 0.0
+    },
+    "tokens_per_task": {
+     "mean": 50216.5,
+     "ci95": 0.0
+    },
+    "unfinished_pct": {
+     "mean": 0.0,
+     "ci95": 0.0
+    },
+    "wall_s": {
+     "mean": 0.5,
+     "ci95": 0.0
+    },
+    "wasted_calls_per_task": {
+     "mean": 0.1167,
+     "ci95": 0.0
+    }
+   }
+  }
+ ]
+}
